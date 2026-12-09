@@ -2,12 +2,12 @@ name: 1A. Post Generate
 
 on:
   schedule:
-    - cron: '26 4 * * *'
-    - cron: '25 4 * * *'
-    - cron: '20 18 * * *'
-    - cron: '45 2 * * *'
-    - cron: '4 11 * * *'
-    - cron: '41 16 * * *'
+    - cron: '3 11 * * *'
+    - cron: '49 6 * * *'
+    - cron: '54 3 * * *'
+    - cron: '26 3 * * *'
+    - cron: '9 11 * * *'
+    - cron: '59 20 * * *'
   workflow_dispatch:
 
 concurrency:
